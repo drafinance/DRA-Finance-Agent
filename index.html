@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#081a35">
+<title>DRA Finance | Financial Assistance South Africa</title>
+<meta name="description" content="DRA Finance offers assistance with selected debt-related and financial matters in South Africa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#081a35;--blue:#164e91;--gold:#d9b66c;--light:#f3f6fa;--text:#26354a;--muted:#718096}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:'DM Sans',sans-serif;color:var(--text);line-height:1.7}a{text-decoration:none;color:inherit}
+.container{width:min(1160px,90%);margin:auto}.topbar{background:#061329;color:#dce5f1;padding:9px 0;font-size:11px}
+.topinner{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}header{position:sticky;top:0;z-index:10;background:white;box-shadow:0 3px 20px #081a3510}
+.nav{height:80px;display:flex;justify-content:space-between;align-items:center}.logo{display:flex;align-items:center;gap:11px}
+.logo-icon{width:47px;height:47px;background:var(--navy);color:var(--gold);display:grid;place-items:center;border-radius:9px;font-weight:800;font-size:18px}
+.logo strong{display:block;font-family:Manrope;color:var(--navy);font-size:19px;line-height:1.3;letter-spacing:1px}.logo small{font-size:9px;letter-spacing:2px;color:#a17b36;font-weight:800}
+.links{display:flex;align-items:center;gap:27px;font-size:13px;font-weight:700}.links a:hover{color:var(--blue)}.navbtn{background:var(--navy);color:white!important;padding:12px 20px;border-radius:5px}
+.menu{display:none;border:0;background:none;font-size:28px;color:var(--navy)}.hero{min-height:610px;display:flex;align-items:center;color:white;background:linear-gradient(100deg,#061329f5,#102e53df),url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:740px;padding:100px 0}.tag{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:3px;text-transform:uppercase;margin-bottom:20px}
+.hero h1{font-family:Manrope;font-size:clamp(40px,6vw,68px);line-height:1.12;letter-spacing:-2px;margin-bottom:24px}.hero h1 span{color:var(--gold)}
+.hero p{max-width:590px;color:#d5dfed;font-size:16px;margin-bottom:32px}.actions{display:flex;flex-wrap:wrap;gap:13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 24px;border-radius:5px;font-size:13px;font-weight:800;transition:.25s}
+.gold{background:var(--gold);color:var(--navy)}.gold:hover{background:white;transform:translateY(-3px)}.outline{border:1px solid #ffffff77;color:white}
+.trust{background:var(--light);border-bottom:1px solid #e5eaf0}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:25px 0}
+.trust-item{display:flex;align-items:center;justify-content:center;gap:13px}.trust-icon{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:white;color:var(--blue);font-size:19px}
+.trust-item strong{display:block;color:var(--navy);font-size:12px}.trust-item small{color:var(--muted);font-size:11px}
+section{padding:85px 0}.section-heading{text-align:center;max-width:690px;margin:0 auto 42px}.section-heading .tag,.about-copy .tag{color:#a17b36;margin-bottom:12px}
+.section-heading h2{font-family:Manrope;color:var(--navy);font-size:clamp(29px,4vw,43px);line-height:1.2;margin-bottom:15px}.section-heading p{font-size:14px;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.about-photo{height:420px;border-radius:9px;background:linear-gradient(0deg,#081a3544,transparent),url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85') center/cover;position:relative}
+.photo-caption{position:absolute;bottom:20px;left:20px;right:20px;background:white;border-left:4px solid var(--gold);padding:17px;color:var(--navy);font-size:13px;font-weight:700}
+.about-copy h2{font-family:Manrope;color:var(--navy);font-size:36px;line-height:1.25;margin-bottom:20px}.about-copy p{font-size:14px;color:var(--muted);margin-bottom:17px}
+.points{display:grid;gap:13px;margin:24px 0}.point{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:700}.tick{width:24px;height:24px;border-radius:50%;background:#edf3fa;color:var(--blue);display:grid;place-items:center}
+.services{background:var(--light)}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.service-card{background:white;border:1px solid #e6ebf1;border-radius:8px;padding:28px 24px;transition:.3s}
+.service-card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #081a3510;border-color:var(--gold)}.service-icon{width:52px;height:52px;border-radius:9px;background:#edf3fa;color:var(--blue);display:grid;place-items:center;font-size:22px;margin-bottom:20px}
+.service-card h3{font-family:Manrope;font-size:17px;color:var(--navy);margin-bottom:10px}.service-card p{font-size:13px;color:var(--muted)}
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:35px}.process-number{font-family:Manrope;font-size:48px;font-weight:800;color:#e4eaf1}
+.process-card h3{color:var(--navy);font-size:18px;margin-bottom:9px}.process-card p{color:var(--muted);font-size:13px}
+.cta{background:linear-gradient(110deg,#061329f5,#102e53f0),url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1500&q=85') center/cover;text-align:center;color:white}
+.cta h2{font-family:Manrope;font-size:clamp(30px,4vw,45px);line-height:1.2;margin-bottom:17px}.cta p{max-width:580px;margin:0 auto 28px;color:#d1ddec;font-size:14px}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px}.contact-info h2{font-family:Manrope;color:var(--navy);font-size:35px;line-height:1.25;margin-bottom:17px}
+.contact-info>p{color:var(--muted);font-size:14px;margin-bottom:30px}.contact-detail{display:flex;align-items:center;gap:15px;margin-bottom:22px}
+.contact-detail .service-icon{flex-shrink:0;margin:0}.contact-detail strong{display:block;color:var(--navy);font-size:13px}.contact-detail span{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.contact-form{padding:34px;background:var(--light);border-radius:9px}.contact-form h3{font-family:Manrope;color:var(--navy);font-size:23px;margin-bottom:20px}
+.field{margin-bottom:15px}.field label{display:block;font-size:12px;font-weight:700;color:var(--navy);margin-bottom:7px}
+.field input,.field textarea,.field select{width:100%;padding:13px;border:1px solid #dce4ee;border-radius:5px;background:white;outline:none;font-size:13px}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--blue)}.field textarea{min-height:110px;resize:vertical}
+.submit{width:100%;border:0;cursor:pointer}.form-note{font-size:10px;color:var(--muted);margin-top:12px}
+footer{background:#061329;color:#d0dbea;padding:50px 0 20px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.footer-about p{font-size:12px;color:#9eacc0;margin-top:19px;max-width:320px}.footer-column h4{color:white;font-size:13px;margin-bottom:17px}
+.footer-column a{display:block;font-size:12px;color:#9eacc0;margin-bottom:10px}.footer-column a:hover{color:var(--gold)}
+.footer-bottom{border-top:1px solid #ffffff20;padding-top:20px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:11px;color:#8d9bb0}
+.disclaimer{font-size:10px;color:#8290a4;margin-top:18px;line-height:1.8}.whatsapp{position:fixed;right:20px;bottom:20px;width:57px;height:57px;background:#20ba68;color:white;display:grid;place-items:center;border-radius:50%;font-size:25px;z-index:9;box-shadow:0 5px 20px #0003}
+@media(max-width:850px){.menu{display:block}.links{display:none;position:absolute;top:80px;left:0;width:100%;background:white;padding:25px 5%;flex-direction:column;align-items:stretch;border-bottom:1px solid #eee}.links.active{display:flex}.about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.service-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.topinner{justify-content:center}.nav{height:72px}.links{top:72px}.hero{min-height:550px}.hero-content{padding:75px 0}.hero h1{letter-spacing:-1px}.hero p{font-size:14px}section{padding:65px 0}.trust-grid,.service-grid,.process-grid,.footer-grid{grid-template-columns:1fr}.trust-item{justify-content:flex-start}.about-photo{height:310px}.contact-form{padding:22px}.footer-grid{gap:30px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="container topinner"><span>Professional Financial Assistance</span><span>Serving Enquiries Across South Africa</span></div></div>
+<header><div class="container nav">
+<a href="#home" class="logo"><div class="logo-icon">DRA</div><div><strong>DRA FINANCE</strong><small>FINANCIAL SOLUTIONS</small></div></a>
+<button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="links" id="links"><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#process">How It Works</a><a href="#contact" class="navbtn">Get Assistance →</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container"><div class="hero-content">
+<div class="tag">Your Financial Assistance Partner</div><h1>A Better Way Forward <span>Starts Here.</span></h1>
+<p>Financial challenges can be difficult to navigate. DRA Finance provides assistance with selected debt-related and financial matters, helping individuals understand their options and take informed next steps.</p>
+<div class="actions"><a href="#contact" class="btn gold">Request Assistance →</a><a href="#services" class="btn outline">Explore Our Services</a></div>
+</div></div></section>
+<div class="trust"><div class="container trust-grid">
+<div class="trust-item"><div class="trust-icon">◈</div><div><strong>Individual Enquiries</strong><small>Every situation deserves attention</small></div></div>
+<div class="trust-item"><div class="trust-icon">✓</div><div><strong>Guidance & Support</strong><small>Understand your available options</small></div></div>
+<div class="trust-item"><div class="trust-icon">▣</div><div><strong>Respectful Service</strong><small>Professional enquiry handling</small></div></div>
+</div></div>
+<section id="about"><div class="container about-grid">
+<div class="about-photo"><div class="photo-caption">Helping individuals explore their financial options.</div></div>
+<div class="about-copy"><div class="tag">About DRA Finance</div><h2>Financial Matters Deserve A Professional Approach.</h2>
+<p>DRA Finance focuses on assisting individuals with selected financial and debt-related matters. We understand that financial difficulties can affect different areas of everyday life.</p>
+<p>Our approach begins with understanding your situation, identifying the relevant matter and discussing appropriate next steps.</p>
+<div class="points"><div class="point"><span class="tick">✓</span> Individual financial enquiries</div><div class="point"><span class="tick">✓</span> Assistance with selected debt matters</div><div class="point"><span class="tick">✓</span> Clear communication throughout your enquiry</div></div>
+<a href="#contact" class="btn gold">Speak To Our Team →</a></div>
+</div></section>
+<section class="services" id="services"><div class="container">
+<div class="section-heading"><div class="tag">Our Areas Of Assistance</div><h2>Explore Our Financial Services</h2><p>Explore the financial matters DRA Finance advertises assistance with. Each enquiry is subject to individual assessment and applicable requirements.</p></div>
+<div class="service-grid">
+<article class="service-card"><div class="service-icon">◈</div><h3>Debt Review Matters</h3><p>Enquiries concerning debt review listings and the processes involved in reviewing an individual's financial circumstances.</p></article>
+<article class="service-card"><div class="service-icon">▤</div><h3>Defaults & Judgments</h3><p>Assistance with enquiries relating to defaults and judgments recorded against an individual's name.</p></article>
+<article class="service-card"><div class="service-icon">⌛</div><h3>Prescription Debt</h3><p>Assistance with enquiries about potentially prescribed debt and the relevant legal requirements.</p></article>
+<article class="service-card"><div class="service-icon">◎</div><h3>Over-Indebtedness</h3><p>Support for individuals experiencing financial pressure who want to understand possible options.</p></article>
+<article class="service-card"><div class="service-icon">⌂</div><h3>Repossession Matters</h3><p>Enquiries about financial obligations and applicable processes relating to potential repossession.</p></article>
+<article class="service-card"><div class="service-icon">♡</div><h3>Life & Funeral Cover</h3><p>Enquiries about available life and funeral cover options, subject to the relevant product provider.</p></article>
+</div></div></section>
+<section id="process"><div class="container">
+<div class="section-heading"><div class="tag">How It Works</div><h2>Getting Started Is Simple</h2><p>Start with an enquiry and allow our team to understand your particular circumstances.</p></div>
+<div class="process-grid"><div class="process-card"><div class="process-number">01</div><h3>Make An Enquiry</h3><p>Contact DRA Finance and briefly explain the financial matter you need assistance with.</p></div>
+<div class="process-card"><div class="process-number">02</div><h3>Discuss Your Situation</h3><p>Provide the relevant information so that your enquiry can be assessed.</p></div>
+<div class="process-card"><div class="process-number">03</div><h3>Explore Next Steps</h3><p>Discuss available options, applicable requirements and any relevant costs.</p></div></div>
+</div></section>
+<section class="cta"><div class="container"><div class="tag">Take The First Step</div><h2>Let's Talk About Your Financial Situation.</h2><p>Have a question about a debt-related matter or financial assistance? Contact DRA Finance to begin your enquiry.</p><a href="https://wa.me/277171145182" target="_blank" rel="noopener" class="btn gold">Chat With Us On WhatsApp →</a></div></section>
+<section id="contact"><div class="container contact-grid">
+<div class="contact-info"><div class="tag">Contact Our Team</div><h2>We're Ready To Hear From You.</h2><p>Send us your enquiry and let us know what kind of assistance you are looking for.</p>
+<div class="contact-detail"><div class="service-icon">☎</div><div><strong>WhatsApp / Telephone</strong><span>+27 71 711 45182</span></div></div>
+<div class="contact-detail"><div class="service-icon">✉</div><div><strong>Email Address</strong><span>nokulightdlamini@gmail.com</span></div></div>
+<div class="contact-detail"><div class="service-icon">⌖</div><div><strong>Location</strong><span>South Africa</span></div></div></div>
+<form class="contact-form" id="contactForm"><h3>Send An Enquiry</h3>
+<div class="field"><label for="name">Full Name</label><input id="name" required placeholder="Enter your full name"></div>
+<div class="field"><label for="phone">Contact Number</label><input id="phone" type="tel" required placeholder="Enter your phone number"></div>
+<div class="field"><label for="service">Service Required</label><select id="service" required><option value="">Select a service</option><option>Debt Review Matters</option><option>Defaults & Judgments</option><option>Prescription Debt</option><option>Over-Indebtedness</option><option>Repossession Matters</option><option>Life & Funeral Cover</option><option>Other Enquiry</option></select></div>
+<div class="field"><label for="message">Your Message</label><textarea id="message" required placeholder="Briefly explain your enquiry..."></textarea></div>
+<button type="submit" class="btn gold submit">Submit Enquiry via WhatsApp →</button><p class="form-note">Your enquiry opens in WhatsApp. Never send passwords, PINs or full banking details.</p></form>
+</div></section>
+</main>
+<footer><div class="container"><div class="footer-grid">
+<div class="footer-about"><a href="#home" class="logo"><div class="logo-icon">DRA</div><div><strong style="color:white">DRA FINANCE</strong><small>FINANCIAL SOLUTIONS</small></div></a><p>Providing assistance with selected financial and debt-related enquiries in South Africa.</p></div>
+<div class="footer-column"><h4>Quick Links</h4><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#process">How It Works</a><a href="#contact">Contact Us</a></div>
+<div class="footer-column"><h4>Contact</h4><a href="https://wa.me/277171145182" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:nokulightdlamini@gmail.com">Email Us</a><a href="#services">Financial Assistance</a></div>
+</div>
+<div class="footer-bottom"><span>© <span id="year"></span> DRA Finance. All rights reserved.</span><span>Designed & Developed by HALOWORKS</span></div>
+<p class="disclaimer">Disclaimer: Website information is for general informational purposes and does not constitute legal, financial or credit advice. Services are subject to individual assessment, applicable laws and relevant third-party requirements. No outcome is guaranteed. Insurance-related products are subject to the relevant provider's terms and conditions.</p>
+</div></footer>
+<a class="whatsapp" href="https://wa.me/277171145182" target="_blank" rel="noopener" aria-label="WhatsApp DRA Finance">☎</a>
+<script>
+const menu=document.getElementById("menu"),links=document.getElementById("links");
+menu.addEventListener("click",()=>{const open=links.classList.toggle("active");menu.setAttribute("aria-expanded",open);menu.textContent=open?"×":"☰";});
+document.querySelectorAll(".links a").forEach(a=>a.addEventListener("click",()=>{links.classList.remove("active");menu.setAttribute("aria-expanded","false");menu.textContent="☰";}));
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("contactForm").addEventListener("submit",function(e){e.preventDefault();
+const name=document.getElementById("name").value.trim(),phone=document.getElementById("phone").value.trim(),service=document.getElementById("service").value,message=document.getElementById("message").value.trim();
+if(!name||!phone||!service||!message){alert("Please complete all fields.");return;}
+const text=`Hello DRA Finance,\n\nI would like to make an enquiry.\n\nName: ${name}\nContact: ${phone}\nService: ${service}\nMessage: ${message}`;
+window.open("https://wa.me/277171145182?text="+encodeURIComponent(text),"_blank");
+});
+</script>
+</body>
+</html>
