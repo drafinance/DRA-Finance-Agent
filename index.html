@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="DRA Agent (Pty) Ltd offers credit profile assessments and assistance with debt review, adverse credit listings, judgments, administration orders and credit record disputes in South Africa.">
+<title>DRA Agent (Pty) Ltd | Enjoy Financial Freedom</title>
+
+<style>
+:root{
+  --black:#080808;
+  --dark:#111111;
+  --panel:#171717;
+  --gold:#d8ad55;
+  --gold-light:#f4d58a;
+  --orange:#ef6428;
+  --white:#ffffff;
+  --muted:#c4c0b7;
+  --green:#159c55;
+  --line:rgba(216,173,85,.25);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--black);
+  color:var(--white);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.65;
+}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+img{max-width:100%;display:block}
+.container{width:min(1160px,92%);margin:auto}
+.gold{color:var(--gold-light)}
+.section{padding:85px 0}
+.section-label{
+  color:var(--gold);
+  font-size:.78rem;
+  font-weight:800;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  margin-bottom:12px;
+}
+.section-title{
+  font-size:clamp(2rem,5vw,3.2rem);
+  line-height:1.12;
+  margin-bottom:18px;
+}
+.section-intro{
+  max-width:720px;
+  color:var(--muted);
+  margin-bottom:35px;
+}
+.btn{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:9px;
+  padding:14px 23px;
+  border-radius:6px;
+  border:1px solid var(--gold);
+  background:linear-gradient(120deg,#f0cf83,#b88632);
+  color:#100d08;
+  font-weight:800;
+  cursor:pointer;
+  transition:.2s;
+}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn-outline{
+  background:transparent;
+  color:var(--gold-light);
+}
+header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(7,7,7,.96);
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(12px);
+}
+.nav{
+  min-height:78px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  min-width:0;
+}
+.brand img{
+  width:62px;
+  height:62px;
+  object-fit:contain;
+  border-radius:50%;
+}
+.brand-text strong{
+  display:block;
+  font-size:1.05rem;
+  letter-spacing:1px;
+}
+.brand-text small{
+  color:var(--gold);
+  font-size:.67rem;
+  letter-spacing:2px;
+}
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:24px;
+}
+.nav-links a{
+  font-size:.9rem;
+  color:#e8e3d9;
+}
+.nav-links a:hover{color:var(--gold)}
+.menu-btn{
+  display:none;
+  color:var(--gold);
+  background:none;
+  border:1px solid var(--line);
+  padding:8px 12px;
+  border-radius:5px;
+  font-size:1.2rem;
+}
+.hero{
+  min-height:690px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 80% 25%,rgba(239,100,40,.17),transparent 35%),
+    radial-gradient(ellipse at 15% 80%,rgba(216,173,85,.10),transparent 38%),
+    linear-gradient(120deg,#080808 20%,#17110c 100%);
+}
+.hero:after{
+  content:"";
+  position:absolute;
+  width:440px;
+  height:440px;
+  border:1px solid rgba(216,173,85,.15);
+  border-radius:50%;
+  right:-130px;
+  top:80px;
+  box-shadow:0 0 0 35px rgba(216,173,85,.025),
+             0 0 0 75px rgba(216,173,85,.02);
+}
+.hero-content{
+  position:relative;
+  z-index:2;
+  max-width:760px;
+  padding:75px 0;
+}
+.hero-logo{
+  width:150px;
+  height:150px;
+  object-fit:contain;
+  margin-bottom:25px;
+  border-radius:50%;
+}
+.hero h1{
+  font-size:clamp(2.7rem,7vw,5.5rem);
+  line-height:1.02;
+  letter-spacing:-2px;
+  margin-bottom:22px;
+}
+.hero h1 span{color:var(--gold-light)}
+.hero p{
+  color:#d3cec5;
+  font-size:1.1rem;
+  max-width:650px;
+  margin-bottom:30px;
+}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+.hero-note{
+  margin-top:28px;
+  font-size:.85rem;
+  color:var(--gold-light);
+}
+.trust-strip{
+  background:#15120d;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  padding:22px 0;
+}
+.trust-items{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  text-align:center;
+}
+.trust-items strong{color:var(--gold-light)}
+.trust-items span{display:block;color:var(--muted);font-size:.86rem}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.card{
+  background:linear-gradient(145deg,#191919,#101010);
+  border:1px solid var(--line);
+  padding:27px;
+  border-radius:12px;
+  transition:.25s;
+}
+.card:hover{
+  transform:translateY(-5px);
+  border-color:var(--gold);
+}
+.card-icon{
+  font-size:1.8rem;
+  margin-bottom:16px;
+}
+.card h3{font-size:1.15rem;margin-bottom:10px;color:var(--gold-light)}
+.card p{color:var(--muted);font-size:.94rem}
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:center;
+}
+.about-panel{
+  border:1px solid var(--line);
+  border-radius:15px;
+  padding:35px;
+  background:linear-gradient(140deg,#1b1710,#101010);
+}
+.about-panel h3{font-size:1.5rem;color:var(--gold-light);margin-bottom:15px}
+.check-list{list-style:none;margin-top:20px}
+.check-list li{margin:13px 0;color:#e7e2d8}
+.check-list li:before{
+  content:"✓";
+  color:var(--gold);
+  font-weight:bold;
+  margin-right:12px;
+}
+.assessment{
+  background:
+   radial-gradient(circle at 90% 15%,rgba(239,100,40,.17),transparent 35%),
+   linear-gradient(120deg,#1a150e,#0d0d0d);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.assessment-box{
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:40px;
+  align-items:center;
+}
+.assessment-highlight{
+  border:1px solid var(--gold);
+  padding:30px;
+  border-radius:14px;
+  text-align:center;
+  background:rgba(0,0,0,.35);
+}
+.assessment-highlight strong{
+  display:block;
+  color:var(--gold-light);
+  font-size:2rem;
+}
+.assessment-highlight span{color:var(--muted)}
+.steps{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
+}
+.step{
+  border-top:2px solid var(--gold);
+  padding:22px 17px;
+  background:#141414;
+  border-radius:0 0 9px 9px;
+}
+.step-number{
+  font-size:2rem;
+  font-weight:900;
+  color:var(--gold);
+}
+.step h3{margin:8px 0;color:var(--gold-light)}
+.step p{font-size:.9rem;color:var(--muted)}
+.faq-list{max-width:850px}
+details{
+  border:1px solid var(--line);
+  border-radius:8px;
+  margin:12px 0;
+  padding:18px 20px;
+  background:#131313;
+}
+summary{
+  cursor:pointer;
+  font-weight:700;
+  color:var(--gold-light);
+}
+details p{color:var(--muted);padding-top:13px}
+.contact-grid{
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:35px;
+}
+.contact-panel{
+  background:#151515;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:30px;
+}
+.contact-panel h3{color:var(--gold-light);margin-bottom:15px}
+.contact-detail{margin:20px 0;color:var(--muted)}
+.contact-detail strong{display:block;color:#fff}
+form{display:grid;gap:14px}
+label{font-size:.88rem;color:#e8dfce}
+input,select,textarea{
+  width:100%;
+  padding:13px 14px;
+  background:#090909;
+  color:white;
+  border:1px solid #51432c;
+  border-radius:6px;
+  outline:none;
+}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+textarea{min-height:125px;resize:vertical}
+.form-note{font-size:.78rem;color:#aaa}
+footer{
+  padding:45px 0 25px;
+  background:#050505;
+  border-top:1px solid var(--line);
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns:1.2fr 1fr 1fr;
+  gap:30px;
+  margin-bottom:30px;
+}
+footer h3,footer h4{color:var(--gold-light);margin-bottom:12px}
+footer p,footer a{color:#aaa;font-size:.9rem}
+.footer-links{display:grid;gap:8px}
+.copyright{
+  padding-top:20px;
+  border-top:1px solid #29241b;
+  color:#888;
+  font-size:.8rem;
+  text-align:center;
+}
+.whatsapp-float{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  z-index:999;
+  background:var(--green);
+  color:white;
+  padding:13px 18px;
+  border-radius:50px;
+  box-shadow:0 8px 30px #0009;
+  font-weight:800;
+}
+.disclaimer{
+  color:#999;
+  font-size:.78rem;
+  line-height:1.7;
+}
+@media(max-width:850px){
+  .menu-btn{display:block}
+  .nav-links{
+    display:none;
+    position:absolute;
+    top:78px;
+    left:0;
+    right:0;
+    padding:22px 5%;
+    background:#090909;
+    border-bottom:1px solid var(--line);
+    flex-direction:column;
+    align-items:flex-start;
+    gap:18px;
+  }
+  .nav-links.open{display:flex}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .about-grid,.assessment-box,.contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+  .section{padding:65px 0}
+  .brand img{width:48px;height:48px}
+  .brand-text strong{font-size:.88rem}
+  .brand-text small{font-size:.55rem}
+  .hero{min-height:630px}
+  .hero h1{letter-spacing:-1px}
+  .hero p{font-size:1rem}
+  .cards,.steps,.trust-items,.footer-grid{grid-template-columns:1fr}
+  .card{padding:23px}
+  .whatsapp-float{right:12px;bottom:12px;padding:12px 15px;font-size:.85rem}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#home" class="brand">
+      <img src="dra-logo.jpg" alt="DRA Agent eagle logo">
+      <span class="brand-text">
+        <strong>DRA AGENT (PTY) LTD</strong>
+        <small>ENJOY FINANCIAL FREEDOM</small>
+      </span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#services">Our Services</a>
+      <a href="#process">How It Works</a>
+      <a href="#faq">FAQs</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <img class="hero-logo" src="dra-logo.jpg" alt="DRA Agent Pty Ltd logo">
+      <div class="section-label">Your financial journey matters</div>
+      <h1>Tired of being <span>declined?</span></h1>
+      <p>
+        Your past does not have to define your future.
+        Get guidance on your credit profile, debt review matters,
+        adverse accounts and other credit-related concerns.
+      </p>
+      <div class="hero-actions">
+        <a class="btn" href="#contact">Request a Free Assessment</a>
+        <a class="btn btn-outline" href="https://wa.me/27837749357" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+      <div class="hero-note">Free initial credit assessment enquiry · No obligation</div>
+    </div>
+  </div>
+</section>
+
+<div class="trust-strip">
+  <div class="container trust-items">
+    <div><strong>PERSONAL GUIDANCE</strong><span>Every enquiry matters</span></div>
+    <div><strong>CREDIT PROFILE SUPPORT</strong><span>Understand your situation</span></div>
+    <div><strong>CLIENT-FOCUSED SERVICE</strong><span>Clear communication</span></div>
+  </div>
+</div>
+
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div>
+      <div class="section-label">About DRA Agent</div>
+      <h2 class="section-title">A second chance starts with <span class="gold">understanding.</span></h2>
+      <p class="section-intro">
+        DRA Agent (Pty) Ltd assists individuals who need guidance
+        with credit-related challenges. Whether you have been declined
+        for finance, have adverse information on your credit profile,
+        or need assistance understanding your debt situation, start
+        with an individual assessment.
+      </p>
+      <p class="section-intro">
+        We believe people deserve clear information about their
+        financial circumstances and the options that may be available
+        to them.
+      </p>
+      <a class="btn" href="#contact">Speak to a Consultant</a>
+    </div>
+
+    <div class="about-panel">
+      <h3>Enjoy Financial Freedom</h3>
+      <p>Our approach focuses on understanding your circumstances before discussing possible next steps.</p>
+      <ul class="check-list">
+        <li>Individual credit-related enquiries</li>
+        <li>Guidance on adverse credit information</li>
+        <li>Debt review assistance enquiries</li>
+        <li>Judgment and administration order enquiries</li>
+        <li>Clear communication about possible next steps</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services" style="background:#0e0e0e">
+  <div class="container">
+    <div class="section-label">What we can assist you with</div>
+    <h2 class="section-title">Our <span class="gold">services</span></h2>
+    <p class="section-intro">
+      Explore the credit and debt-related matters you can discuss
+      with a DRA Agent consultant. Each case is assessed individually.
+    </p>
+
+    <div class="cards">
+      <article class="card">
+        <div class="card-icon">📋</div>
+        <h3>Debt Review Assistance</h3>
+        <p>Enquire about your current debt review status, available information and possible next steps.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">📊</div>
+        <h3>Blacklisted & Adverse Accounts</h3>
+        <p>Get guidance on adverse credit information and how to understand entries appearing on your credit profile.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">⚖️</div>
+        <h3>Judgments & Administration Orders</h3>
+        <p>Discuss judgments and administration orders recorded against your name and enquire about the relevant procedures.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🗂️</div>
+        <h3>Older Debts & Arrears</h3>
+        <p>Ask about debts that have been outstanding for several years, including questions relating to prescription.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🔎</div>
+        <h3>Credit Profile Assessment</h3>
+        <p>Request an initial assessment to better understand your credit-related concerns and possible options.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🛡️</div>
+        <h3>Fraud & Identity Theft Enquiries</h3>
+        <p>Discuss accounts or credit information you believe may be linked to fraud or identity misuse.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">📑</div>
+        <h3>Credit Record Disputes</h3>
+        <p>Enquire about information you believe is inaccurate, outdated or incorrectly associated with your identity.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">💬</div>
+        <h3>Declined Finance Enquiries</h3>
+        <p>Discuss possible reasons for a finance application being declined and what information may need attention.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🤝</div>
+        <h3>Personal Financial Guidance</h3>
+        <p>Explain your circumstances and receive information about the appropriate next steps for your enquiry.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section assessment">
+  <div class="container assessment-box">
+    <div>
+      <div class="section-label">Take the first step</div>
+      <h2 class="section-title">Your journey begins with a <span class="gold">credit assessment.</span></h2>
+      <p class="section-intro">
+        Not sure why you are being declined? Start by telling us
+        about your situation. A consultant can discuss your enquiry
+        and explain what information may be needed.
+      </p>
+      <a class="btn" href="#contact">Request My Assessment</a>
+    </div>
+    <div class="assessment-highlight">
+      <strong>FREE</strong>
+      <strong>Credit Assessment</strong>
+      <span>Initial assessment enquiry</span>
+      <hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+      <p>No obligation to proceed. Any further services, fees or costs must be explained and agreed before work begins.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="process">
+  <div class="container">
+    <div class="section-label">A simple starting point</div>
+    <h2 class="section-title">How it <span class="gold">works</span></h2>
+    <p class="section-intro">Start with an enquiry and take the next step once you understand your options.</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">01</div>
+        <h3>Contact Us</h3>
+        <p>Send your enquiry using WhatsApp or the contact form.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">02</div>
+        <h3>Explain Your Situation</h3>
+        <p>Tell the consultant what credit or debt-related challenge you are experiencing.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">03</div>
+        <h3>Assessment</h3>
+        <p>Discuss the relevant information and understand the possible options for your case.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">04</div>
+        <h3>Next Steps</h3>
+        <p>Review the proposed process, applicable costs and requirements before deciding how to proceed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" style="background:#0e0e0e">
+  <div class="container">
+    <div class="section-label">Frequently asked questions</div>
+    <h2 class="section-title">Questions & <span class="gold">answers</span></h2>
+    <p class="section-intro">Some useful information before you contact us.</p>
+
+    <div class="faq-list">
+      <details>
+        <summary>Is the initial credit assessment free?</summary>
+        <p>The business advertises a free initial credit assessment. Confirm the exact scope of the assessment with the consultant. Any additional service fees should be explained before you agree to proceed.</p>
+      </details>
+
+      <details>
+        <summary>Can a judgment be removed from my credit profile?</summary>
+        <p>That depends on the facts, the court record and the applicable legal process. A judgment cannot simply be removed on request. Your individual circumstances must be assessed.</p>
+      </details>
+
+      <details>
+        <summary>Can old debts be prescribed?</summary>
+        <p>Some debts may prescribe, but prescription depends on the type of debt, relevant dates and whether events interrupted or delayed prescription. Do not assume that every debt older than three years has prescribed.</p>
+      </details>
+
+      <details>
+        <summary>Can you assist with fraud-related accounts?</summary>
+        <p>You can enquire about accounts you believe were opened fraudulently or without your permission. Keep relevant evidence and report suspected identity theft to the appropriate authorities and institutions.</p>
+      </details>
+
+      <details>
+        <summary>Can you guarantee that I will be approved for finance?</summary>
+        <p>No. Credit decisions are made by the relevant credit provider. No assessment or service can guarantee approval or a particular credit outcome.</p>
+      </details>
+
+      <details>
+        <summary>What should I prepare for my enquiry?</summary>
+        <p>You can start by explaining the issue. A consultant can tell you what documents may be relevant. Do not send identity documents, bank details or sensitive credit reports through an unverified channel.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-label">Get in touch</div>
+    <h2 class="section-title">Let's discuss your <span class="gold">situation.</span></h2>
+    <p class="section-intro">Contact DRA Agent to make an enquiry or request an initial credit assessment.</p>
+
+    <div class="contact-grid">
+      <div class="contact-panel">
+        <h3>Contact Information</h3>
+        <p class="contact-detail">
+          <strong>WhatsApp Consultant</strong>
+          Nokukhanya Dlamini
+        </p>
+        <p class="contact-detail">
+          <strong>WhatsApp / Phone</strong>
+          +27 83 774 9357
+        </p>
+        <p class="contact-detail">
+          <strong>Location</strong>
+          South Africa
+        </p>
+        <a class="btn" href="https://wa.me/27837749357" target="_blank" rel="noopener" style="width:100%;margin-top:10px">Chat on WhatsApp</a>
+      </div>
+
+      <div class="contact-panel">
+        <h3>Request an Assessment</h3>
+        <form id="enquiryForm">
+          <div>
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+          </div>
+          <div>
+            <label for="phone">Phone / WhatsApp Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g. 083 000 0000" required>
+          </div>
+          <div>
+            <label for="service">How can we assist you?</label>
+            <select id="service" name="service">
+              <option value="Free Credit Profile Assessment">Free Credit Profile Assessment</option>
+              <option value="Debt Review Assistance">Debt Review Assistance</option>
+              <option value="Blacklisted & Adverse Accounts">Blacklisted & Adverse Accounts</option>
+              <option value="Judgments & Administration Orders">Judgments & Administration Orders</option>
+              <option value="Older Debts & Prescription">Older Debts & Prescription</option>
+              <option value="Fraud & Identity Theft Enquiry">Fraud & Identity Theft Enquiry</option>
+              <option value="Credit Record Dispute">Credit Record Dispute</option>
+              <option value="Other Enquiry">Other Enquiry</option>
+            </select>
+          </div>
+          <div>
+            <label for="message">Brief Description</label>
+            <textarea id="message" name="message" placeholder="Tell us briefly about your situation (please do not include ID numbers or banking PINs)"></textarea>
+          </div>
+          <button type="submit" class="btn">Send Enquiry via WhatsApp</button>
+          <p class="form-note">By submitting, your enquiry details will open in WhatsApp to send directly to a consultant.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>DRA AGENT (PTY) LTD</h3>
+        <p>Enjoy Financial Freedom. Assisting individuals with credit profile assessments and credit-related enquiries in South Africa.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#services">Our Services</a>
+          <a href="#process">How It Works</a>
+          <a href="#faq">FAQs</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4>Disclaimer</h4>
+        <p class="disclaimer">
+          DRA Agent (Pty) Ltd provides general credit profile guidance and administrative assistance. No specific credit approval or outcome is guaranteed. All assessments are subject to individual review and applicable South African legislation.
+        </p>
+      </div>
+    </div>
+    <div class="copyright">
+      &copy; 2026 DRA Agent (Pty) Ltd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/27837749357" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp Us</a>
+
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+
+menuBtn.addEventListener('click', () => {
+  const isOpen = navLinks.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', isOpen);
+});
+
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  });
+});
+
+const enquiryForm = document.getElementById('enquiryForm');
+enquiryForm.addEventListener('submit', function(e) {
+  e.preventDefault();
+  const name = document.getElementById('fullName').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const service = document.getElementById('service').value;
+  const message = document.getElementById('message').value.trim();
+
+  const text = `Hello DRA Agent,%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Enquiry:* ${encodeURIComponent(service)}%0A*Details:* ${encodeURIComponent(message || 'N/A')}`;
+  window.open(`https://wa.me/27837749357?text=${text}`, '_blank', 'noopener');
+});
+</script>
+
+</body>
+</html>
